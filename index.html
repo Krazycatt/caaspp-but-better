@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Practice and Training Test Site</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== TOP HEADER ===== -->
+  <header class="top-header">
+    <div class="header-logos">
+      <!-- CAASPP Logo (official) -->
+      <div class="logo-caaspp">
+        <img src="caaspp-logo.svg" alt="CAASPP – California Assessment of Student Performance and Progress" class="logo-img caaspp-img" />
+      </div>
+
+      <div class="logo-divider"></div>
+
+      <!-- ELPAC Logo (official) -->
+      <div class="logo-elpac">
+        <img src="elpac-logo.svg" alt="ELPAC – English Language Proficiency Assessments for California" class="logo-img elpac-img" />
+      </div>
+    </div>
+
+    <div class="header-actions">
+      <button class="action-btn" id="read-page-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+          <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+          <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+        </svg>
+        Read Page
+      </button>
+      <button class="action-btn icon-only" id="accessibility-btn" title="Accessibility Settings">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="5" r="2"/>
+          <path d="M12 22V12M12 12l-3-4M12 12l3-4M9 22l1.5-5M15 22l-1.5-5"/>
+          <path d="M7 8l-3 2M17 8l3 2"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== NAV BAR ===== -->
+  <nav class="site-nav">
+    <div class="nav-left">
+      <svg class="shield-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+        <polyline points="9 12 11 14 15 10"/>
+      </svg>
+      Practice and Training Test Site
+    </div>
+    <div class="nav-right">
+      <button class="diag-btn" id="run-diagnostics-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <rect x="2" y="3" width="20" height="14" rx="2"/>
+          <line x1="8" y1="21" x2="16" y2="21"/>
+          <line x1="12" y1="17" x2="12" y2="21"/>
+          <polyline points="6 10 10 14 14 8 18 12"/>
+        </svg>
+        Run Diagnostics
+      </button>
+      <span class="browser-info">Chrome v147</span>
+    </div>
+  </nav>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="main-content">
+
+    <!-- Wave Background decorations -->
+    <div class="wave-bl"></div>
+    <div class="wave-br"></div>
+    <div class="wave-tr"></div>
+
+    <!-- Login Card -->
+    <div class="login-card" id="login-screen">
+
+      <!-- Card Header Row -->
+      <div class="card-header-row">
+        <h1 class="card-title">Please Sign In</h1>
+        <div class="site-toggle">
+          <button class="toggle-btn operational" id="op-toggle">
+            <svg class="toggle-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <polyline points="17 1 21 5 17 9"/>
+              <path d="M3 11V9a4 4 0 0 1 4-4h14"/>
+              <polyline points="7 23 3 19 7 15"/>
+              <path d="M21 13v2a4 4 0 0 1-4 4H3"/>
+            </svg>
+            <span>Operational<br>Test Site</span>
+          </button>
+          <button class="toggle-btn practice active" id="prac-toggle">
+            <svg class="toggle-icon hex-icon" viewBox="0 0 24 24" fill="none">
+              <polygon points="12 2 20 7 20 17 12 22 4 17 4 7" fill="#006B3F" stroke="#fff" stroke-width="1"/>
+              <path d="M12 7v10M7 12h10" stroke="#fff" stroke-width="2"/>
+            </svg>
+            <span>Practice<br>Test Site</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Card Body Row -->
+      <div class="card-body-row">
+        <!-- Left: Sign-In Form -->
+        <div class="form-section">
+          <div class="form-group">
+            <label for="first-name">First Name:</label>
+            <div class="input-wrapper">
+              <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="#0072B8" stroke-width="2">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                <circle cx="12" cy="7" r="4"/>
+              </svg>
+              <input type="text" id="first-name" placeholder="EX: JORDAN" autocomplete="off" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="ssid">SSID:</label>
+            <div class="input-wrapper">
+              <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="#0072B8" stroke-width="2">
+                <rect x="2" y="5" width="20" height="14" rx="2"/>
+                <circle cx="8" cy="12" r="2"/>
+                <line x1="12" y1="9" x2="19" y2="9"/>
+                <line x1="12" y1="12" x2="19" y2="12"/>
+                <line x1="12" y1="15" x2="16" y2="15"/>
+              </svg>
+              <input type="text" id="ssid" placeholder="EX: 123456789" autocomplete="off" />
+            </div>
+          </div>
+          <button class="sign-in-btn" id="sign-in-btn">Sign In</button>
+        </div>
+
+        <!-- Divider -->
+        <div class="card-divider"></div>
+
+        <!-- Right: Guest Access -->
+        <div class="guest-section">
+          <button class="continue-guest-btn" id="continue-guest-btn">
+            <span class="guest-btn-text">Continue as Guest</span>
+            <div class="guest-icon-wrap">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Head silhouette -->
+                <circle cx="24" cy="16" r="10" fill="rgba(255,255,255,0.25)"/>
+                <path d="M8 40c0-8.837 7.163-16 16-16s16 7.163 16 16" fill="rgba(255,255,255,0.25)"/>
+                <!-- Question mark -->
+                <text x="24" y="44" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="22" font-weight="bold" font-family="Arial">?</text>
+              </svg>
+            </div>
+          </button>
+        </div>
+      </div>
+
+    </div><!-- end login-card -->
+
+    <!-- Info Box -->
+    <div class="info-box" id="login-info-box">
+      <p>Welcome to the Practice and Training Test site. You can use this site to take practice and training tests. Some questions require you to select one answer; others require you to type a short answer, draw a picture, or complete another type of open-ended task.</p>
+    </div>
+
+    <!-- ===== REVEAL SCREEN (hidden initially) ===== -->
+    <div class="reveal-screen hidden" id="reveal-screen">
+      <div class="reveal-card">
+        <div class="reveal-icon">
+          <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg" fill="none">
+            <circle cx="40" cy="40" r="38" fill="#e8f5e9" stroke="#006B3F" stroke-width="3"/>
+            <path d="M22 42l12 12 24-26" stroke="#006B3F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h2 class="reveal-title">Good News!</h2>
+        <p class="reveal-message">
+          State testing is <strong>useless</strong> — so you do <strong>not</strong> need to do it. 🎉
+        </p>
+        <p class="reveal-sub">Go enjoy your day instead.</p>
+        <button class="reveal-back-btn" id="reveal-back-btn">← Go Back</button>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <span class="footer-copy">Copyright &copy; 2026. All rights reserved.</span>
+    <div class="footer-logo">
+      <img src="cambium-logo.svg" alt="Cambium Assessment" class="cambium-logo-img" />
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
